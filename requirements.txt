@@ -1,0 +1,5 @@
+PyQt6>=6.0
+psutil>=7.2
+pyqtgraph>=0.14
+# numpy is a dependency of pyqtgraph but can be listed explicitly
+numpy>=2.4

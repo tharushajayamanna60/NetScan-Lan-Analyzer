@@ -1,0 +1,17 @@
+[project]
+name = "netscan"
+version = "0.1.0"
+description = "Cyberpunk-inspired LAN scanner and traffic monitor"
+authors = [ { name="Your Name", email="you@example.com" } ]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+dependencies = [
+    "PyQt6>=6.0",
+    "psutil>=7.2",
+    "pyqtgraph>=0.14",
+    "numpy>=2.4",
+]
+
+[tool.black]
+line-length = 88
